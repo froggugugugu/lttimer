@@ -1,0 +1,9 @@
+# Python
+__pycache__/
+*.pyc
+
+# ユーザー設定ファイル
+lt_timer_config.json
+
+# ツール直接出力（AI生成の生データ）
+testreport/
